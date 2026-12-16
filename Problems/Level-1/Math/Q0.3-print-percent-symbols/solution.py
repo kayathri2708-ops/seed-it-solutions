@@ -15,7 +15,7 @@ from typing import *
 import sys
 
 def main():
-    print("%%")
+    print ("%%")
     pass
 
 if __name__ == '__main__':
