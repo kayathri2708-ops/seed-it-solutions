@@ -65,8 +65,21 @@
       ],
       "folderPath": "Problems/Level-1/Math/Q0.5-read-and-print-integer",
       "lastSolvedAt": "2026-12-16T09:24:58.999Z"
+    },
+    "Q0.13": {
+      "questionId": "Q0.13",
+      "title": "Area of a Circle",
+      "level": 1,
+      "category": "Math",
+      "difficulty": "Beginner",
+      "language": "python",
+      "languages": [
+        "python"
+      ],
+      "folderPath": "Problems/Level-1/Math/Q0.13-area-of-a-circle",
+      "lastSolvedAt": "2026-12-16T15:22:38.493Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-16T09:25:02.532Z"
+  "lastSynced": "2026-12-16T15:22:38.493Z"
 }
