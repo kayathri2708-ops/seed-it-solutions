@@ -78,8 +78,21 @@
       ],
       "folderPath": "Problems/Level-1/Math/Q0.13-area-of-a-circle",
       "lastSolvedAt": "2026-12-16T15:22:38.493Z"
+    },
+    "Q0.11": {
+      "questionId": "Q0.11",
+      "title": "Sum of Two Integers",
+      "level": 1,
+      "category": "Math",
+      "difficulty": "Beginner",
+      "language": "python",
+      "languages": [
+        "python"
+      ],
+      "folderPath": "Problems/Level-1/Math/Q0.11-sum-of-two-integers",
+      "lastSolvedAt": "2026-12-17T05:30:20.085Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-17T05:30:09.645Z"
+  "lastSynced": "2026-12-17T05:30:20.085Z"
 }
