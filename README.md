@@ -4,23 +4,24 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 
 ## Progress & Statistics
 
-![Total Solved](https://img.shields.io/badge/Solved-22%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-15-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-7-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-0-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
+![Total Solved](https://img.shields.io/badge/Solved-23%20Problems-blue?style=for-the-badge) ![Beginner](https://img.shields.io/badge/Beginner-16-brightgreen?style=for-the-badge) ![Easy](https://img.shields.io/badge/Easy-7-green?style=for-the-badge) ![Medium](https://img.shields.io/badge/Medium-0-orange?style=for-the-badge) ![Hard](https://img.shields.io/badge/Hard-0-red?style=for-the-badge)
 
 ## Progress by Level
 
 | Level / Track | Solved Problems | Categories Covered |
 | :--- | :---: | :--- |
-| **Level 1** | 22 | General, Math |
+| **Level 1** | 23 | General, Math |
 
 ### Languages Breakdown
 
 - **PYTHON**: 18 solutions
-- **PYTHON3**: 4 solutions
+- **PYTHON3**: 5 solutions
 
 ## Recent Activity
 
 | Date | Problem | Level | Category | Difficulty | Languages | Solution |
 | :--- | :--- | :---: | :--- | :---: | :---: | :---: |
+| 2026-12-18 | [Q0.40 - Month Name from Number](./Problems/Level-1/Math/Q0.40-month-name-from-number) | Level 1 | Math | `Beginner` | python3 | [View](./Problems/Level-1/Math/Q0.40-month-name-from-number) |
 | 2026-12-18 | [Q0.19 - Print Single Percent Sign](./Problems/Level-1/Math/Q0.19-print-single-percent-sign) | Level 1 | Math | `Beginner` | python3 | [View](./Problems/Level-1/Math/Q0.19-print-single-percent-sign) |
 | 2026-12-18 | [Q0.34 - Check Positive, Negative, or Zero](./Problems/Level-1/Math/Q0.34-check-positive-negative-or-zero) | Level 1 | Math | `Beginner` | python3 | [View](./Problems/Level-1/Math/Q0.34-check-positive-negative-or-zero) |
 | 2026-12-18 | [Q0.10 - Check Odd or Even Number](./Problems/Level-1/Math/Q0.10-check-odd-or-even-number) | Level 1 | Math | `Beginner` | python3 | [View](./Problems/Level-1/Math/Q0.10-check-odd-or-even-number) |
@@ -47,7 +48,7 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 ## Problem Index by Level & Category
 
 <details open>
-<summary><b>Level 1 (22 Problems)</b></summary>
+<summary><b>Level 1 (23 Problems)</b></summary>
 
 #### General (7)
 
@@ -59,7 +60,7 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 - [Q0.21 - Format Two Numbers with Width Padding](./Problems/Level-1/General/Q0.21-format-two-numbers-with-width-padding) — `Easy` (python)
 - [Q0.22 - Print Float in Scientific Notation](./Problems/Level-1/General/Q0.22-print-float-in-scientific-notation) — `Easy` (python)
 
-#### Math (15)
+#### Math (16)
 
 - [Q0.1 - Print Formatted Welcome Message](./Problems/Level-1/Math/Q0.1-print-formatted-welcome-message) — `Beginner` (python)
 - [Q0.2 - Print Newline Escape Sequence](./Problems/Level-1/Math/Q0.2-print-newline-escape-sequence) — `Beginner` (python)
@@ -76,6 +77,7 @@ Automated problem solving portfolio & level-by-level algorithmic tracks synced f
 - [Q0.13 - Area of a Circle](./Problems/Level-1/Math/Q0.13-area-of-a-circle) — `Beginner` (python)
 - [Q0.19 - Print Single Percent Sign](./Problems/Level-1/Math/Q0.19-print-single-percent-sign) — `Beginner` (python3)
 - [Q0.34 - Check Positive, Negative, or Zero](./Problems/Level-1/Math/Q0.34-check-positive-negative-or-zero) — `Beginner` (python3)
+- [Q0.40 - Month Name from Number](./Problems/Level-1/Math/Q0.40-month-name-from-number) — `Beginner` (python3)
 
 </details>
 
