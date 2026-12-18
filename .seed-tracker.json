@@ -1,5 +1,6 @@
 {
-  "version": 1,
+  "version": "2.0.0",
+  "lastSynced": "2026-12-18T08:48:32.632Z",
   "problems": {
     "Q0.1": {
       "questionId": "Q0.1",
@@ -234,8 +235,26 @@
       ],
       "folderPath": "Problems/Level-1/Math/Q0.8-read-and-print-message",
       "lastSolvedAt": "2026-12-18T07:08:11.910Z"
+    },
+    "Q0.6": {
+      "questionId": "Q0.6",
+      "title": "Read and Print Character",
+      "slug": "basic-level-0-datatypes-6",
+      "category": "Math",
+      "difficulty": "Beginner",
+      "level": 1,
+      "qbCategory": "CCD",
+      "tags": [
+        ".c",
+        "programming"
+      ],
+      "isCourseProblem": false,
+      "folderPath": "Problems/Level-1/Math/Q0.6-read-and-print-character",
+      "languages": [
+        "python3"
+      ],
+      "lastSolvedAt": "2026-12-18T08:48:32.632Z"
     }
   },
-  "projects": [],
-  "lastSynced": "2026-12-18T07:08:11.918Z"
+  "projects": []
 }
