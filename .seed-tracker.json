@@ -342,8 +342,21 @@
       ],
       "folderPath": "Problems/Level-1/General/Q0.35-check-divisibility-by-3",
       "lastSolvedAt": "2026-12-18T16:08:23.839Z"
+    },
+    "Q0.83": {
+      "questionId": "Q0.83",
+      "title": "Inverted Ascending Number Triangle Pattern",
+      "level": 1,
+      "category": "Math",
+      "difficulty": "Beginner",
+      "language": "python",
+      "languages": [
+        "python"
+      ],
+      "folderPath": "Problems/Level-1/Math/Q0.83-inverted-ascending-number-triangle-pattern",
+      "lastSolvedAt": "2026-12-22T15:22:33.713Z"
     }
   },
   "projects": [],
-  "lastSynced": "2026-12-18T16:08:23.839Z"
+  "lastSynced": "2026-12-22T15:22:33.713Z"
 }
