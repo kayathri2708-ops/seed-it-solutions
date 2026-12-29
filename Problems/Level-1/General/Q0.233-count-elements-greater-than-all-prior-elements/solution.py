@@ -1,0 +1,36 @@
+"""
+Problem: Q0.233 - Count Elements Greater Than All Prior Elements
+Category: General
+Difficulty: Easy
+Level: Level 1
+Platform: SEED-IT Platform (https://seedit.site)
+Date Solved: 2026-12-29
+Language: python
+"""
+
+import sys, json, math, collections, itertools, heapq, bisect, functools
+from functools import reduce
+from typing import *
+
+import sys
+def main():
+    data= sys. stdin.read().split()
+    if not data:
+        return 
+    n= int(data[0])
+    arr=list(map(int,data[1:n+1]))
+    count=1
+    max_so_far=arr[0]
+    for  i in range(1,n):
+        if arr[i]>max_so_far:
+          count+=1
+          max_so_far=arr[i]
+    print (count)
+    
+
+
+
+    pass
+
+if __name__ == '__main__':
+    main()
